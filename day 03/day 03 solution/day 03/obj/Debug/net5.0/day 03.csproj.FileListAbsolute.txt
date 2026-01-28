@@ -1,0 +1,15 @@
+D:\رواد\c#\3\day 03\day 03 solution\day 03\obj\Debug\net5.0\day 03.GeneratedMSBuildEditorConfig.editorconfig
+D:\رواد\c#\3\day 03\day 03 solution\day 03\obj\Debug\net5.0\day 03.AssemblyInfoInputs.cache
+D:\رواد\c#\3\day 03\day 03 solution\day 03\obj\Debug\net5.0\day 03.AssemblyInfo.cs
+D:\رواد\c#\3\day 03\day 03 solution\day 03\obj\Debug\net5.0\day 03.csproj.CoreCompileInputs.cache
+D:\رواد\c#\3\day 03\day 03 solution\day 03\bin\Debug\net5.0\day 03.exe
+D:\رواد\c#\3\day 03\day 03 solution\day 03\bin\Debug\net5.0\day 03.deps.json
+D:\رواد\c#\3\day 03\day 03 solution\day 03\bin\Debug\net5.0\day 03.runtimeconfig.json
+D:\رواد\c#\3\day 03\day 03 solution\day 03\bin\Debug\net5.0\day 03.runtimeconfig.dev.json
+D:\رواد\c#\3\day 03\day 03 solution\day 03\bin\Debug\net5.0\day 03.dll
+D:\رواد\c#\3\day 03\day 03 solution\day 03\bin\Debug\net5.0\day 03.pdb
+D:\رواد\c#\3\day 03\day 03 solution\day 03\obj\Debug\net5.0\day 03.dll
+D:\رواد\c#\3\day 03\day 03 solution\day 03\obj\Debug\net5.0\refint\day 03.dll
+D:\رواد\c#\3\day 03\day 03 solution\day 03\obj\Debug\net5.0\day 03.pdb
+D:\رواد\c#\3\day 03\day 03 solution\day 03\obj\Debug\net5.0\day 03.genruntimeconfig.cache
+D:\رواد\c#\3\day 03\day 03 solution\day 03\obj\Debug\net5.0\ref\day 03.dll
